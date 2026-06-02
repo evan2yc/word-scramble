@@ -7,7 +7,7 @@ import os
 WORDS = [
     "python", "scramble", "keyboard", "puzzle", "terminal",
     "penguin", "dolphin", "cactus", "algebra", "blanket",
-    "chicken", "dolphin", "eclipse", "frisbee", "glacier",
+    "chicken", "crystal", "eclipse", "frisbee", "glacier",
     "hammock", "igloo", "jigsaw", "kayak", "lantern",
     "muffin", "noodle", "octopus", "pretzel", "quartz",
     "rocket", "sphinx", "torpedo", "ukulele", "vortex",
